@@ -4,7 +4,7 @@ Tên nhóm: Ca nhan · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NguyenThanhCong-2
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Thành Công (trưởng nhóm) | 2A202603789 | Cá nhân (thực hiện toàn bộ CP1–CP4) | chưa |
+| 1 | Nguyễn Thành Công (trưởng nhóm) | 2A202603789 | Cá nhân (thực hiện toàn bộ CP1–CP4) | đã nộp |
 
 # Cá nhân
 
