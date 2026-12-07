@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Ca nhan · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NguyenThanhCong-2A202603789-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Nguyễn Thành Công (trưởng nhóm) | 2A202603789 | Cá nhân (thực hiện toàn bộ CP1–CP4) | chưa |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## NguyenThanhCong-2A202603789
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4 (đo live `n21-f16.gguf`)
+- Đã làm gì: Tự thực hiện toàn bộ quy trình bài lab trên Google Colab T4 GPU từ kiểm tra mask loss (`1_mask_audit.py`), huấn luyện LoRA SFT trên contract `tool` (`2_train.py`), so sánh công bằng với baseline `zero`/`few-shot` và kiểm tra regression `sql` (`3_compare.py`), đến merge/convert GGUF và chạy lại `n21-f16.gguf` (`4_export.py`), sau đó tổng hợp báo cáo và kiểm tra qua `verify.py`.
+- Đóng góp: 100%

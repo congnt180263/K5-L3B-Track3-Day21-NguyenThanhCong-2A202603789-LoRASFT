@@ -1,0 +1,23 @@
+{
+ "files": [
+  {
+   "file": "adapted (HF, trước export · cùng task)",
+   "size_mb": null,
+   "pass_k": 1.0,
+   "pass1": 1.0,
+   "format": 1.0
+  },
+  {
+   "file": "n21-f16.gguf",
+   "size_mb": 1198.2,
+   "pass_k": 1.0,
+   "pass1": 1.0,
+   "format": 1.0
+  }
+ ],
+ "template_in_gguf": true,
+ "same_task_ids": true,
+ "template_kwargs_sent": true,
+ "track": "logix",
+ "bench": null
+}
